@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+xgboost
+transformers
+torch
+spacy
+seqeval
+streamlit
+praw
+python-dotenv

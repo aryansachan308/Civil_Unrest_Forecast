@@ -1,0 +1,6 @@
+venv/
+data/raw/
+*.pkl
+*.pt
+.env
+__pycache__/
