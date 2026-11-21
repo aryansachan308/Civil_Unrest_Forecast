@@ -4,3 +4,4 @@ data/raw/
 *.pt
 .env
 __pycache__/
+data/processed/posts_full.csv
