@@ -1,123 +1,350 @@
 region,date,n_posts
-Andhra Pradesh,2020-11-05,2
-Andhra Pradesh,2020-11-25,1
-Andhra Pradesh,2020-11-26,2
-Andhra Pradesh,2020-11-27,17
-Andhra Pradesh,2020-11-28,3
-Andhra Pradesh,2020-11-29,2
-Andhra Pradesh,2020-11-30,1
-Andhra Pradesh,2020-12-03,4
-Andhra Pradesh,2020-12-05,1
-Andhra Pradesh,2020-12-07,7
-Andhra Pradesh,2020-12-08,35
-Andhra Pradesh,2020-12-09,5
-Andhra Pradesh,2020-12-11,2
-Andhra Pradesh,2020-12-13,5
-Andhra Pradesh,2020-12-14,2
-Andhra Pradesh,2020-12-15,1
-Andhra Pradesh,2020-12-16,2
-Andhra Pradesh,2020-12-18,3
-Andhra Pradesh,2020-12-21,2
-Andhra Pradesh,2020-12-22,2
-Andhra Pradesh,2020-12-23,1
-Andhra Pradesh,2020-12-24,1
-Andhra Pradesh,2020-12-25,2
-Andhra Pradesh,2020-12-26,2
-Andhra Pradesh,2020-12-27,2
-Andhra Pradesh,2020-12-28,1
-Andhra Pradesh,2020-12-29,1
-Andhra Pradesh,2021-01-03,2
-Andhra Pradesh,2021-01-04,2
-Andhra Pradesh,2021-01-05,1
-Andhra Pradesh,2021-01-06,1
-Andhra Pradesh,2021-01-07,1
-Andhra Pradesh,2021-01-08,1
-Andhra Pradesh,2021-01-11,1
-Andhra Pradesh,2021-01-16,1
-Andhra Pradesh,2021-01-17,1
-Andhra Pradesh,2021-01-19,2
-Andhra Pradesh,2021-01-21,1
-Andhra Pradesh,2021-01-23,2
-Andhra Pradesh,2021-01-26,5
-Andhra Pradesh,2021-01-27,2
-Andhra Pradesh,2021-01-28,3
-Andhra Pradesh,2021-01-29,3
-Andhra Pradesh,2021-01-31,1
-Andhra Pradesh,2021-02-01,2
-Andhra Pradesh,2021-02-02,10
-Andhra Pradesh,2021-02-03,49
-Andhra Pradesh,2021-02-04,33
-Andhra Pradesh,2021-02-05,18
-Andhra Pradesh,2021-02-06,6
-Andhra Pradesh,2021-02-07,5
-Andhra Pradesh,2021-02-08,2
-Andhra Pradesh,2021-02-09,5
-Andhra Pradesh,2021-02-12,1
-Andhra Pradesh,2021-02-13,1
-Andhra Pradesh,2021-02-16,2
-Andhra Pradesh,2021-02-20,1
-Andhra Pradesh,2021-03-01,1
-Andhra Pradesh,2021-03-09,1
-Andhra Pradesh,2021-03-10,1
-Andhra Pradesh,2021-03-13,1
-Andhra Pradesh,2021-03-15,2
-Andhra Pradesh,2021-03-16,1
-Andhra Pradesh,2021-03-17,1
-Andhra Pradesh,2021-03-23,1
-Andhra Pradesh,2021-03-24,1
-Andhra Pradesh,2021-03-25,2
-Andhra Pradesh,2021-03-26,1
-Andhra Pradesh,2021-03-29,1
-Andhra Pradesh,2021-04-03,1
-Andhra Pradesh,2021-04-04,1
-Andhra Pradesh,2021-04-08,1
-Andhra Pradesh,2021-04-09,1
-Andhra Pradesh,2021-04-28,1
-Andhra Pradesh,2021-05-02,3
-Andhra Pradesh,2021-05-03,1
-Andhra Pradesh,2021-05-04,1
-Andhra Pradesh,2021-05-06,1
-Andhra Pradesh,2021-05-07,1
-Andhra Pradesh,2021-05-10,1
-Andhra Pradesh,2021-05-13,1
-Andhra Pradesh,2021-05-21,1
-Andhra Pradesh,2021-06-12,1
-Andhra Pradesh,2021-06-26,7
-Andhra Pradesh,2021-07-01,1
-Andhra Pradesh,2021-07-02,1
-Andhra Pradesh,2021-07-06,1
-Andhra Pradesh,2021-07-07,1
-Andhra Pradesh,2021-07-09,1
-Andhra Pradesh,2021-07-13,1
-Andhra Pradesh,2021-07-21,1
-Andhra Pradesh,2021-07-22,2
-Andhra Pradesh,2021-07-24,4
-Andhra Pradesh,2021-07-28,1
-Andhra Pradesh,2021-08-06,2
-Andhra Pradesh,2021-08-12,1
-Andhra Pradesh,2021-08-15,1
-Andhra Pradesh,2021-08-24,1
-Andhra Pradesh,2021-08-26,1
-Andhra Pradesh,2021-08-28,1
-Andhra Pradesh,2021-08-29,2
-Andhra Pradesh,2021-08-31,1
-Andhra Pradesh,2021-09-03,1
-Andhra Pradesh,2021-09-08,2
-Andhra Pradesh,2021-09-10,1
-Andhra Pradesh,2021-09-11,1
-Andhra Pradesh,2021-09-12,1
-Andhra Pradesh,2021-09-17,2
-Andhra Pradesh,2021-09-21,1
-Andhra Pradesh,2021-09-27,2
-Andhra Pradesh,2021-09-28,2
-Andhra Pradesh,2021-10-03,2
-Andhra Pradesh,2021-10-04,1
-Andhra Pradesh,2021-10-05,1
-Andhra Pradesh,2021-10-06,2
-Andhra Pradesh,2021-10-07,1
-Andhra Pradesh,2021-10-23,1
-Andhra Pradesh,2021-11-19,19
-Andhra Pradesh,2021-11-20,3
+Andhra Pradesh & Telangana,2020-11-05,3
+Andhra Pradesh & Telangana,2020-11-06,2
+Andhra Pradesh & Telangana,2020-11-14,1
+Andhra Pradesh & Telangana,2020-11-17,1
+Andhra Pradesh & Telangana,2020-11-23,1
+Andhra Pradesh & Telangana,2020-11-25,3
+Andhra Pradesh & Telangana,2020-11-26,47
+Andhra Pradesh & Telangana,2020-11-27,93
+Andhra Pradesh & Telangana,2020-11-28,33
+Andhra Pradesh & Telangana,2020-11-29,20
+Andhra Pradesh & Telangana,2020-11-30,26
+Andhra Pradesh & Telangana,2020-12-01,20
+Andhra Pradesh & Telangana,2020-12-02,15
+Andhra Pradesh & Telangana,2020-12-03,29
+Andhra Pradesh & Telangana,2020-12-04,13
+Andhra Pradesh & Telangana,2020-12-05,24
+Andhra Pradesh & Telangana,2020-12-06,56
+Andhra Pradesh & Telangana,2020-12-07,75
+Andhra Pradesh & Telangana,2020-12-08,251
+Andhra Pradesh & Telangana,2020-12-09,50
+Andhra Pradesh & Telangana,2020-12-10,24
+Andhra Pradesh & Telangana,2020-12-11,10
+Andhra Pradesh & Telangana,2020-12-12,7
+Andhra Pradesh & Telangana,2020-12-13,53
+Andhra Pradesh & Telangana,2020-12-14,27
+Andhra Pradesh & Telangana,2020-12-15,16
+Andhra Pradesh & Telangana,2020-12-16,19
+Andhra Pradesh & Telangana,2020-12-17,34
+Andhra Pradesh & Telangana,2020-12-18,20
+Andhra Pradesh & Telangana,2020-12-19,15
+Andhra Pradesh & Telangana,2020-12-20,14
+Andhra Pradesh & Telangana,2020-12-21,26
+Andhra Pradesh & Telangana,2020-12-22,16
+Andhra Pradesh & Telangana,2020-12-23,19
+Andhra Pradesh & Telangana,2020-12-24,21
+Andhra Pradesh & Telangana,2020-12-25,18
+Andhra Pradesh & Telangana,2020-12-26,35
+Andhra Pradesh & Telangana,2020-12-27,34
+Andhra Pradesh & Telangana,2020-12-28,17
+Andhra Pradesh & Telangana,2020-12-29,14
+Andhra Pradesh & Telangana,2020-12-30,21
+Andhra Pradesh & Telangana,2020-12-31,21
+Andhra Pradesh & Telangana,2021-01-01,17
+Andhra Pradesh & Telangana,2021-01-02,10
+Andhra Pradesh & Telangana,2021-01-03,19
+Andhra Pradesh & Telangana,2021-01-04,15
+Andhra Pradesh & Telangana,2021-01-05,24
+Andhra Pradesh & Telangana,2021-01-06,14
+Andhra Pradesh & Telangana,2021-01-07,17
+Andhra Pradesh & Telangana,2021-01-08,20
+Andhra Pradesh & Telangana,2021-01-09,11
+Andhra Pradesh & Telangana,2021-01-10,11
+Andhra Pradesh & Telangana,2021-01-11,10
+Andhra Pradesh & Telangana,2021-01-12,14
+Andhra Pradesh & Telangana,2021-01-13,6
+Andhra Pradesh & Telangana,2021-01-14,14
+Andhra Pradesh & Telangana,2021-01-15,8
+Andhra Pradesh & Telangana,2021-01-16,4
+Andhra Pradesh & Telangana,2021-01-17,13
+Andhra Pradesh & Telangana,2021-01-18,7
+Andhra Pradesh & Telangana,2021-01-19,17
+Andhra Pradesh & Telangana,2021-01-20,15
+Andhra Pradesh & Telangana,2021-01-21,11
+Andhra Pradesh & Telangana,2021-01-22,7
+Andhra Pradesh & Telangana,2021-01-23,8
+Andhra Pradesh & Telangana,2021-01-24,4
+Andhra Pradesh & Telangana,2021-01-25,10
+Andhra Pradesh & Telangana,2021-01-26,169
+Andhra Pradesh & Telangana,2021-01-27,38
+Andhra Pradesh & Telangana,2021-01-28,23
+Andhra Pradesh & Telangana,2021-01-29,38
+Andhra Pradesh & Telangana,2021-01-30,28
+Andhra Pradesh & Telangana,2021-01-31,24
+Andhra Pradesh & Telangana,2021-02-01,25
+Andhra Pradesh & Telangana,2021-02-02,143
+Andhra Pradesh & Telangana,2021-02-03,477
+Andhra Pradesh & Telangana,2021-02-04,305
+Andhra Pradesh & Telangana,2021-02-05,177
+Andhra Pradesh & Telangana,2021-02-06,88
+Andhra Pradesh & Telangana,2021-02-07,25
+Andhra Pradesh & Telangana,2021-02-08,35
+Andhra Pradesh & Telangana,2021-02-09,40
+Andhra Pradesh & Telangana,2021-02-10,30
+Andhra Pradesh & Telangana,2021-02-11,35
+Andhra Pradesh & Telangana,2021-02-12,14
+Andhra Pradesh & Telangana,2021-02-13,17
+Andhra Pradesh & Telangana,2021-02-14,16
+Andhra Pradesh & Telangana,2021-02-15,15
+Andhra Pradesh & Telangana,2021-02-16,18
+Andhra Pradesh & Telangana,2021-02-17,17
+Andhra Pradesh & Telangana,2021-02-18,13
+Andhra Pradesh & Telangana,2021-02-19,6
+Andhra Pradesh & Telangana,2021-02-20,11
+Andhra Pradesh & Telangana,2021-02-21,7
+Andhra Pradesh & Telangana,2021-02-22,4
+Andhra Pradesh & Telangana,2021-02-23,7
+Andhra Pradesh & Telangana,2021-02-24,7
+Andhra Pradesh & Telangana,2021-02-25,4
+Andhra Pradesh & Telangana,2021-02-26,5
+Andhra Pradesh & Telangana,2021-02-27,9
+Andhra Pradesh & Telangana,2021-02-28,8
+Andhra Pradesh & Telangana,2021-03-01,2
+Andhra Pradesh & Telangana,2021-03-02,8
+Andhra Pradesh & Telangana,2021-03-04,3
+Andhra Pradesh & Telangana,2021-03-05,8
+Andhra Pradesh & Telangana,2021-03-06,12
+Andhra Pradesh & Telangana,2021-03-07,1
+Andhra Pradesh & Telangana,2021-03-08,5
+Andhra Pradesh & Telangana,2021-03-09,6
+Andhra Pradesh & Telangana,2021-03-10,10
+Andhra Pradesh & Telangana,2021-03-11,5
+Andhra Pradesh & Telangana,2021-03-12,2
+Andhra Pradesh & Telangana,2021-03-13,5
+Andhra Pradesh & Telangana,2021-03-14,3
+Andhra Pradesh & Telangana,2021-03-15,12
+Andhra Pradesh & Telangana,2021-03-16,7
+Andhra Pradesh & Telangana,2021-03-17,3
+Andhra Pradesh & Telangana,2021-03-18,14
+Andhra Pradesh & Telangana,2021-03-19,4
+Andhra Pradesh & Telangana,2021-03-20,3
+Andhra Pradesh & Telangana,2021-03-21,4
+Andhra Pradesh & Telangana,2021-03-23,3
+Andhra Pradesh & Telangana,2021-03-24,2
+Andhra Pradesh & Telangana,2021-03-25,7
+Andhra Pradesh & Telangana,2021-03-26,11
+Andhra Pradesh & Telangana,2021-03-27,7
+Andhra Pradesh & Telangana,2021-03-28,9
+Andhra Pradesh & Telangana,2021-03-29,3
+Andhra Pradesh & Telangana,2021-03-30,3
+Andhra Pradesh & Telangana,2021-03-31,3
+Andhra Pradesh & Telangana,2021-04-01,1
+Andhra Pradesh & Telangana,2021-04-03,4
+Andhra Pradesh & Telangana,2021-04-04,2
+Andhra Pradesh & Telangana,2021-04-05,2
+Andhra Pradesh & Telangana,2021-04-06,2
+Andhra Pradesh & Telangana,2021-04-07,1
+Andhra Pradesh & Telangana,2021-04-08,3
+Andhra Pradesh & Telangana,2021-04-09,4
+Andhra Pradesh & Telangana,2021-04-10,1
+Andhra Pradesh & Telangana,2021-04-11,4
+Andhra Pradesh & Telangana,2021-04-12,1
+Andhra Pradesh & Telangana,2021-04-13,1
+Andhra Pradesh & Telangana,2021-04-14,2
+Andhra Pradesh & Telangana,2021-04-15,5
+Andhra Pradesh & Telangana,2021-04-16,6
+Andhra Pradesh & Telangana,2021-04-17,3
+Andhra Pradesh & Telangana,2021-04-18,4
+Andhra Pradesh & Telangana,2021-04-19,5
+Andhra Pradesh & Telangana,2021-04-20,4
+Andhra Pradesh & Telangana,2021-04-21,6
+Andhra Pradesh & Telangana,2021-04-22,3
+Andhra Pradesh & Telangana,2021-04-23,2
+Andhra Pradesh & Telangana,2021-04-24,1
+Andhra Pradesh & Telangana,2021-04-25,1
+Andhra Pradesh & Telangana,2021-04-26,4
+Andhra Pradesh & Telangana,2021-04-27,4
+Andhra Pradesh & Telangana,2021-04-28,2
+Andhra Pradesh & Telangana,2021-04-29,2
+Andhra Pradesh & Telangana,2021-04-30,4
+Andhra Pradesh & Telangana,2021-05-01,1
+Andhra Pradesh & Telangana,2021-05-02,4
+Andhra Pradesh & Telangana,2021-05-03,2
+Andhra Pradesh & Telangana,2021-05-04,7
+Andhra Pradesh & Telangana,2021-05-06,3
+Andhra Pradesh & Telangana,2021-05-07,1
+Andhra Pradesh & Telangana,2021-05-08,3
+Andhra Pradesh & Telangana,2021-05-09,1
+Andhra Pradesh & Telangana,2021-05-10,11
+Andhra Pradesh & Telangana,2021-05-11,3
+Andhra Pradesh & Telangana,2021-05-12,3
+Andhra Pradesh & Telangana,2021-05-13,2
+Andhra Pradesh & Telangana,2021-05-14,1
+Andhra Pradesh & Telangana,2021-05-15,4
+Andhra Pradesh & Telangana,2021-05-16,3
+Andhra Pradesh & Telangana,2021-05-18,1
+Andhra Pradesh & Telangana,2021-05-19,2
+Andhra Pradesh & Telangana,2021-05-20,2
+Andhra Pradesh & Telangana,2021-05-21,2
+Andhra Pradesh & Telangana,2021-05-22,2
+Andhra Pradesh & Telangana,2021-05-23,4
+Andhra Pradesh & Telangana,2021-05-24,6
+Andhra Pradesh & Telangana,2021-05-25,4
+Andhra Pradesh & Telangana,2021-05-26,6
+Andhra Pradesh & Telangana,2021-05-27,7
+Andhra Pradesh & Telangana,2021-05-28,1
+Andhra Pradesh & Telangana,2021-05-29,4
+Andhra Pradesh & Telangana,2021-06-01,1
+Andhra Pradesh & Telangana,2021-06-02,1
+Andhra Pradesh & Telangana,2021-06-03,2
+Andhra Pradesh & Telangana,2021-06-04,2
+Andhra Pradesh & Telangana,2021-06-05,7
+Andhra Pradesh & Telangana,2021-06-06,3
+Andhra Pradesh & Telangana,2021-06-07,6
+Andhra Pradesh & Telangana,2021-06-08,6
+Andhra Pradesh & Telangana,2021-06-09,6
+Andhra Pradesh & Telangana,2021-06-10,4
+Andhra Pradesh & Telangana,2021-06-11,2
+Andhra Pradesh & Telangana,2021-06-12,14
+Andhra Pradesh & Telangana,2021-06-14,1
+Andhra Pradesh & Telangana,2021-06-16,3
+Andhra Pradesh & Telangana,2021-06-17,3
+Andhra Pradesh & Telangana,2021-06-18,2
+Andhra Pradesh & Telangana,2021-06-19,1
+Andhra Pradesh & Telangana,2021-06-20,9
+Andhra Pradesh & Telangana,2021-06-21,2
+Andhra Pradesh & Telangana,2021-06-22,2
+Andhra Pradesh & Telangana,2021-06-23,1
+Andhra Pradesh & Telangana,2021-06-24,1
+Andhra Pradesh & Telangana,2021-06-25,2
+Andhra Pradesh & Telangana,2021-06-26,22
+Andhra Pradesh & Telangana,2021-06-27,10
+Andhra Pradesh & Telangana,2021-06-28,4
+Andhra Pradesh & Telangana,2021-06-29,3
+Andhra Pradesh & Telangana,2021-06-30,2
+Andhra Pradesh & Telangana,2021-07-01,4
+Andhra Pradesh & Telangana,2021-07-02,3
+Andhra Pradesh & Telangana,2021-07-04,4
+Andhra Pradesh & Telangana,2021-07-06,1
+Andhra Pradesh & Telangana,2021-07-07,3
+Andhra Pradesh & Telangana,2021-07-08,2
+Andhra Pradesh & Telangana,2021-07-09,3
+Andhra Pradesh & Telangana,2021-07-10,2
+Andhra Pradesh & Telangana,2021-07-11,2
+Andhra Pradesh & Telangana,2021-07-12,2
+Andhra Pradesh & Telangana,2021-07-13,6
+Andhra Pradesh & Telangana,2021-07-15,1
+Andhra Pradesh & Telangana,2021-07-16,1
+Andhra Pradesh & Telangana,2021-07-17,8
+Andhra Pradesh & Telangana,2021-07-18,1
+Andhra Pradesh & Telangana,2021-07-19,1
+Andhra Pradesh & Telangana,2021-07-20,1
+Andhra Pradesh & Telangana,2021-07-21,5
+Andhra Pradesh & Telangana,2021-07-22,12
+Andhra Pradesh & Telangana,2021-07-23,5
+Andhra Pradesh & Telangana,2021-07-24,6
+Andhra Pradesh & Telangana,2021-07-25,1
+Andhra Pradesh & Telangana,2021-07-26,23
+Andhra Pradesh & Telangana,2021-07-27,4
+Andhra Pradesh & Telangana,2021-07-28,6
+Andhra Pradesh & Telangana,2021-07-30,1
+Andhra Pradesh & Telangana,2021-07-31,3
+Andhra Pradesh & Telangana,2021-08-01,4
+Andhra Pradesh & Telangana,2021-08-02,1
+Andhra Pradesh & Telangana,2021-08-03,3
+Andhra Pradesh & Telangana,2021-08-04,2
+Andhra Pradesh & Telangana,2021-08-05,1
+Andhra Pradesh & Telangana,2021-08-06,8
+Andhra Pradesh & Telangana,2021-08-07,2
+Andhra Pradesh & Telangana,2021-08-08,6
+Andhra Pradesh & Telangana,2021-08-09,2
+Andhra Pradesh & Telangana,2021-08-10,2
+Andhra Pradesh & Telangana,2021-08-11,3
+Andhra Pradesh & Telangana,2021-08-12,1
+Andhra Pradesh & Telangana,2021-08-13,2
+Andhra Pradesh & Telangana,2021-08-14,3
+Andhra Pradesh & Telangana,2021-08-15,3
+Andhra Pradesh & Telangana,2021-08-16,3
+Andhra Pradesh & Telangana,2021-08-18,3
+Andhra Pradesh & Telangana,2021-08-20,4
+Andhra Pradesh & Telangana,2021-08-21,4
+Andhra Pradesh & Telangana,2021-08-23,1
+Andhra Pradesh & Telangana,2021-08-24,5
+Andhra Pradesh & Telangana,2021-08-26,7
+Andhra Pradesh & Telangana,2021-08-27,2
+Andhra Pradesh & Telangana,2021-08-28,31
+Andhra Pradesh & Telangana,2021-08-29,14
+Andhra Pradesh & Telangana,2021-08-30,6
+Andhra Pradesh & Telangana,2021-08-31,2
+Andhra Pradesh & Telangana,2021-09-01,6
+Andhra Pradesh & Telangana,2021-09-02,1
+Andhra Pradesh & Telangana,2021-09-03,1
+Andhra Pradesh & Telangana,2021-09-04,3
+Andhra Pradesh & Telangana,2021-09-05,8
+Andhra Pradesh & Telangana,2021-09-06,9
+Andhra Pradesh & Telangana,2021-09-07,5
+Andhra Pradesh & Telangana,2021-09-08,13
+Andhra Pradesh & Telangana,2021-09-09,7
+Andhra Pradesh & Telangana,2021-09-10,1
+Andhra Pradesh & Telangana,2021-09-11,5
+Andhra Pradesh & Telangana,2021-09-12,4
+Andhra Pradesh & Telangana,2021-09-13,2
+Andhra Pradesh & Telangana,2021-09-14,4
+Andhra Pradesh & Telangana,2021-09-15,11
+Andhra Pradesh & Telangana,2021-09-16,2
+Andhra Pradesh & Telangana,2021-09-17,5
+Andhra Pradesh & Telangana,2021-09-18,3
+Andhra Pradesh & Telangana,2021-09-19,5
+Andhra Pradesh & Telangana,2021-09-20,2
+Andhra Pradesh & Telangana,2021-09-21,8
+Andhra Pradesh & Telangana,2021-09-22,14
+Andhra Pradesh & Telangana,2021-09-23,5
+Andhra Pradesh & Telangana,2021-09-24,3
+Andhra Pradesh & Telangana,2021-09-25,3
+Andhra Pradesh & Telangana,2021-09-26,8
+Andhra Pradesh & Telangana,2021-09-27,41
+Andhra Pradesh & Telangana,2021-09-28,12
+Andhra Pradesh & Telangana,2021-09-29,4
+Andhra Pradesh & Telangana,2021-09-30,4
+Andhra Pradesh & Telangana,2021-10-01,3
+Andhra Pradesh & Telangana,2021-10-02,1
+Andhra Pradesh & Telangana,2021-10-03,26
+Andhra Pradesh & Telangana,2021-10-04,25
+Andhra Pradesh & Telangana,2021-10-05,21
+Andhra Pradesh & Telangana,2021-10-06,16
+Andhra Pradesh & Telangana,2021-10-07,12
+Andhra Pradesh & Telangana,2021-10-08,4
+Andhra Pradesh & Telangana,2021-10-09,6
+Andhra Pradesh & Telangana,2021-10-10,3
+Andhra Pradesh & Telangana,2021-10-11,6
+Andhra Pradesh & Telangana,2021-10-12,5
+Andhra Pradesh & Telangana,2021-10-13,4
+Andhra Pradesh & Telangana,2021-10-14,2
+Andhra Pradesh & Telangana,2021-10-15,9
+Andhra Pradesh & Telangana,2021-10-16,8
+Andhra Pradesh & Telangana,2021-10-18,10
+Andhra Pradesh & Telangana,2021-10-21,4
+Andhra Pradesh & Telangana,2021-10-22,3
+Andhra Pradesh & Telangana,2021-10-23,2
+Andhra Pradesh & Telangana,2021-10-25,5
+Andhra Pradesh & Telangana,2021-10-26,1
+Andhra Pradesh & Telangana,2021-10-27,2
+Andhra Pradesh & Telangana,2021-10-28,1
+Andhra Pradesh & Telangana,2021-10-29,3
+Andhra Pradesh & Telangana,2021-10-30,1
+Andhra Pradesh & Telangana,2021-10-31,1
+Andhra Pradesh & Telangana,2021-11-01,3
+Andhra Pradesh & Telangana,2021-11-02,2
+Andhra Pradesh & Telangana,2021-11-03,2
+Andhra Pradesh & Telangana,2021-11-04,3
+Andhra Pradesh & Telangana,2021-11-05,2
+Andhra Pradesh & Telangana,2021-11-06,2
+Andhra Pradesh & Telangana,2021-11-07,13
+Andhra Pradesh & Telangana,2021-11-08,2
+Andhra Pradesh & Telangana,2021-11-09,1
+Andhra Pradesh & Telangana,2021-11-10,3
+Andhra Pradesh & Telangana,2021-11-11,4
+Andhra Pradesh & Telangana,2021-11-12,9
+Andhra Pradesh & Telangana,2021-11-13,6
+Andhra Pradesh & Telangana,2021-11-14,2
+Andhra Pradesh & Telangana,2021-11-15,1
+Andhra Pradesh & Telangana,2021-11-16,5
+Andhra Pradesh & Telangana,2021-11-17,4
+Andhra Pradesh & Telangana,2021-11-18,24
+Andhra Pradesh & Telangana,2021-11-19,235
+Andhra Pradesh & Telangana,2021-11-20,37
+Andhra Pradesh & Telangana,2021-11-21,2
 Assam,2020-11-26,15
 Assam,2020-11-27,28
 Assam,2020-11-28,10
@@ -5664,347 +5891,6 @@ Tamil Nadu,2021-11-18,1
 Tamil Nadu,2021-11-19,302
 Tamil Nadu,2021-11-20,33
 Tamil Nadu,2021-11-21,4
-Telangana,2020-11-05,1
-Telangana,2020-11-06,2
-Telangana,2020-11-14,1
-Telangana,2020-11-17,1
-Telangana,2020-11-23,1
-Telangana,2020-11-25,2
-Telangana,2020-11-26,45
-Telangana,2020-11-27,76
-Telangana,2020-11-28,30
-Telangana,2020-11-29,18
-Telangana,2020-11-30,25
-Telangana,2020-12-01,20
-Telangana,2020-12-02,15
-Telangana,2020-12-03,25
-Telangana,2020-12-04,13
-Telangana,2020-12-05,23
-Telangana,2020-12-06,56
-Telangana,2020-12-07,68
-Telangana,2020-12-08,216
-Telangana,2020-12-09,45
-Telangana,2020-12-10,24
-Telangana,2020-12-11,8
-Telangana,2020-12-12,7
-Telangana,2020-12-13,48
-Telangana,2020-12-14,25
-Telangana,2020-12-15,15
-Telangana,2020-12-16,17
-Telangana,2020-12-17,34
-Telangana,2020-12-18,17
-Telangana,2020-12-19,15
-Telangana,2020-12-20,14
-Telangana,2020-12-21,24
-Telangana,2020-12-22,14
-Telangana,2020-12-23,18
-Telangana,2020-12-24,20
-Telangana,2020-12-25,16
-Telangana,2020-12-26,33
-Telangana,2020-12-27,32
-Telangana,2020-12-28,16
-Telangana,2020-12-29,13
-Telangana,2020-12-30,21
-Telangana,2020-12-31,21
-Telangana,2021-01-01,17
-Telangana,2021-01-02,10
-Telangana,2021-01-03,17
-Telangana,2021-01-04,13
-Telangana,2021-01-05,23
-Telangana,2021-01-06,13
-Telangana,2021-01-07,16
-Telangana,2021-01-08,19
-Telangana,2021-01-09,11
-Telangana,2021-01-10,11
-Telangana,2021-01-11,9
-Telangana,2021-01-12,14
-Telangana,2021-01-13,6
-Telangana,2021-01-14,14
-Telangana,2021-01-15,8
-Telangana,2021-01-16,3
-Telangana,2021-01-17,12
-Telangana,2021-01-18,7
-Telangana,2021-01-19,15
-Telangana,2021-01-20,15
-Telangana,2021-01-21,10
-Telangana,2021-01-22,7
-Telangana,2021-01-23,6
-Telangana,2021-01-24,4
-Telangana,2021-01-25,10
-Telangana,2021-01-26,164
-Telangana,2021-01-27,36
-Telangana,2021-01-28,20
-Telangana,2021-01-29,35
-Telangana,2021-01-30,28
-Telangana,2021-01-31,23
-Telangana,2021-02-01,23
-Telangana,2021-02-02,133
-Telangana,2021-02-03,428
-Telangana,2021-02-04,272
-Telangana,2021-02-05,159
-Telangana,2021-02-06,82
-Telangana,2021-02-07,20
-Telangana,2021-02-08,33
-Telangana,2021-02-09,35
-Telangana,2021-02-10,30
-Telangana,2021-02-11,35
-Telangana,2021-02-12,13
-Telangana,2021-02-13,16
-Telangana,2021-02-14,16
-Telangana,2021-02-15,15
-Telangana,2021-02-16,16
-Telangana,2021-02-17,17
-Telangana,2021-02-18,13
-Telangana,2021-02-19,6
-Telangana,2021-02-20,10
-Telangana,2021-02-21,7
-Telangana,2021-02-22,4
-Telangana,2021-02-23,7
-Telangana,2021-02-24,7
-Telangana,2021-02-25,4
-Telangana,2021-02-26,5
-Telangana,2021-02-27,9
-Telangana,2021-02-28,8
-Telangana,2021-03-01,1
-Telangana,2021-03-02,8
-Telangana,2021-03-04,3
-Telangana,2021-03-05,8
-Telangana,2021-03-06,12
-Telangana,2021-03-07,1
-Telangana,2021-03-08,5
-Telangana,2021-03-09,5
-Telangana,2021-03-10,9
-Telangana,2021-03-11,5
-Telangana,2021-03-12,2
-Telangana,2021-03-13,4
-Telangana,2021-03-14,3
-Telangana,2021-03-15,10
-Telangana,2021-03-16,6
-Telangana,2021-03-17,2
-Telangana,2021-03-18,14
-Telangana,2021-03-19,4
-Telangana,2021-03-20,3
-Telangana,2021-03-21,4
-Telangana,2021-03-23,2
-Telangana,2021-03-24,1
-Telangana,2021-03-25,5
-Telangana,2021-03-26,10
-Telangana,2021-03-27,7
-Telangana,2021-03-28,9
-Telangana,2021-03-29,2
-Telangana,2021-03-30,3
-Telangana,2021-03-31,3
-Telangana,2021-04-01,1
-Telangana,2021-04-03,3
-Telangana,2021-04-04,1
-Telangana,2021-04-05,2
-Telangana,2021-04-06,2
-Telangana,2021-04-07,1
-Telangana,2021-04-08,2
-Telangana,2021-04-09,3
-Telangana,2021-04-10,1
-Telangana,2021-04-11,4
-Telangana,2021-04-12,1
-Telangana,2021-04-13,1
-Telangana,2021-04-14,2
-Telangana,2021-04-15,5
-Telangana,2021-04-16,6
-Telangana,2021-04-17,3
-Telangana,2021-04-18,4
-Telangana,2021-04-19,5
-Telangana,2021-04-20,4
-Telangana,2021-04-21,6
-Telangana,2021-04-22,3
-Telangana,2021-04-23,2
-Telangana,2021-04-24,1
-Telangana,2021-04-25,1
-Telangana,2021-04-26,4
-Telangana,2021-04-27,4
-Telangana,2021-04-28,1
-Telangana,2021-04-29,2
-Telangana,2021-04-30,4
-Telangana,2021-05-01,1
-Telangana,2021-05-02,1
-Telangana,2021-05-03,1
-Telangana,2021-05-04,6
-Telangana,2021-05-06,2
-Telangana,2021-05-08,3
-Telangana,2021-05-09,1
-Telangana,2021-05-10,10
-Telangana,2021-05-11,3
-Telangana,2021-05-12,3
-Telangana,2021-05-13,1
-Telangana,2021-05-14,1
-Telangana,2021-05-15,4
-Telangana,2021-05-16,3
-Telangana,2021-05-18,1
-Telangana,2021-05-19,2
-Telangana,2021-05-20,2
-Telangana,2021-05-21,1
-Telangana,2021-05-22,2
-Telangana,2021-05-23,4
-Telangana,2021-05-24,6
-Telangana,2021-05-25,4
-Telangana,2021-05-26,6
-Telangana,2021-05-27,7
-Telangana,2021-05-28,1
-Telangana,2021-05-29,4
-Telangana,2021-06-01,1
-Telangana,2021-06-02,1
-Telangana,2021-06-03,2
-Telangana,2021-06-04,2
-Telangana,2021-06-05,7
-Telangana,2021-06-06,3
-Telangana,2021-06-07,6
-Telangana,2021-06-08,6
-Telangana,2021-06-09,6
-Telangana,2021-06-10,4
-Telangana,2021-06-11,2
-Telangana,2021-06-12,13
-Telangana,2021-06-14,1
-Telangana,2021-06-16,3
-Telangana,2021-06-17,3
-Telangana,2021-06-18,2
-Telangana,2021-06-19,1
-Telangana,2021-06-20,9
-Telangana,2021-06-21,2
-Telangana,2021-06-22,2
-Telangana,2021-06-23,1
-Telangana,2021-06-24,1
-Telangana,2021-06-25,2
-Telangana,2021-06-26,15
-Telangana,2021-06-27,10
-Telangana,2021-06-28,4
-Telangana,2021-06-29,3
-Telangana,2021-06-30,2
-Telangana,2021-07-01,3
-Telangana,2021-07-02,2
-Telangana,2021-07-04,4
-Telangana,2021-07-07,2
-Telangana,2021-07-08,2
-Telangana,2021-07-09,2
-Telangana,2021-07-10,2
-Telangana,2021-07-11,2
-Telangana,2021-07-12,2
-Telangana,2021-07-13,5
-Telangana,2021-07-15,1
-Telangana,2021-07-16,1
-Telangana,2021-07-17,8
-Telangana,2021-07-18,1
-Telangana,2021-07-19,1
-Telangana,2021-07-20,1
-Telangana,2021-07-21,4
-Telangana,2021-07-22,10
-Telangana,2021-07-23,5
-Telangana,2021-07-24,2
-Telangana,2021-07-25,1
-Telangana,2021-07-26,23
-Telangana,2021-07-27,4
-Telangana,2021-07-28,5
-Telangana,2021-07-30,1
-Telangana,2021-07-31,3
-Telangana,2021-08-01,4
-Telangana,2021-08-02,1
-Telangana,2021-08-03,3
-Telangana,2021-08-04,2
-Telangana,2021-08-05,1
-Telangana,2021-08-06,6
-Telangana,2021-08-07,2
-Telangana,2021-08-08,6
-Telangana,2021-08-09,2
-Telangana,2021-08-10,2
-Telangana,2021-08-11,3
-Telangana,2021-08-13,2
-Telangana,2021-08-14,3
-Telangana,2021-08-15,2
-Telangana,2021-08-16,3
-Telangana,2021-08-18,3
-Telangana,2021-08-20,4
-Telangana,2021-08-21,4
-Telangana,2021-08-23,1
-Telangana,2021-08-24,4
-Telangana,2021-08-26,6
-Telangana,2021-08-27,2
-Telangana,2021-08-28,30
-Telangana,2021-08-29,12
-Telangana,2021-08-30,6
-Telangana,2021-08-31,1
-Telangana,2021-09-01,6
-Telangana,2021-09-02,1
-Telangana,2021-09-04,3
-Telangana,2021-09-05,8
-Telangana,2021-09-06,9
-Telangana,2021-09-07,5
-Telangana,2021-09-08,11
-Telangana,2021-09-09,7
-Telangana,2021-09-11,4
-Telangana,2021-09-12,3
-Telangana,2021-09-13,2
-Telangana,2021-09-14,4
-Telangana,2021-09-15,11
-Telangana,2021-09-16,2
-Telangana,2021-09-17,3
-Telangana,2021-09-18,3
-Telangana,2021-09-19,5
-Telangana,2021-09-20,2
-Telangana,2021-09-21,7
-Telangana,2021-09-22,14
-Telangana,2021-09-23,5
-Telangana,2021-09-24,3
-Telangana,2021-09-25,3
-Telangana,2021-09-26,8
-Telangana,2021-09-27,39
-Telangana,2021-09-28,10
-Telangana,2021-09-29,4
-Telangana,2021-09-30,4
-Telangana,2021-10-01,3
-Telangana,2021-10-02,1
-Telangana,2021-10-03,24
-Telangana,2021-10-04,24
-Telangana,2021-10-05,20
-Telangana,2021-10-06,14
-Telangana,2021-10-07,11
-Telangana,2021-10-08,4
-Telangana,2021-10-09,6
-Telangana,2021-10-10,3
-Telangana,2021-10-11,6
-Telangana,2021-10-12,5
-Telangana,2021-10-13,4
-Telangana,2021-10-14,2
-Telangana,2021-10-15,9
-Telangana,2021-10-16,8
-Telangana,2021-10-18,10
-Telangana,2021-10-21,4
-Telangana,2021-10-22,3
-Telangana,2021-10-23,1
-Telangana,2021-10-25,5
-Telangana,2021-10-26,1
-Telangana,2021-10-27,2
-Telangana,2021-10-28,1
-Telangana,2021-10-29,3
-Telangana,2021-10-30,1
-Telangana,2021-10-31,1
-Telangana,2021-11-01,3
-Telangana,2021-11-02,2
-Telangana,2021-11-03,2
-Telangana,2021-11-04,3
-Telangana,2021-11-05,2
-Telangana,2021-11-06,2
-Telangana,2021-11-07,13
-Telangana,2021-11-08,2
-Telangana,2021-11-09,1
-Telangana,2021-11-10,3
-Telangana,2021-11-11,4
-Telangana,2021-11-12,9
-Telangana,2021-11-13,6
-Telangana,2021-11-14,2
-Telangana,2021-11-15,1
-Telangana,2021-11-16,5
-Telangana,2021-11-17,4
-Telangana,2021-11-18,24
-Telangana,2021-11-19,216
-Telangana,2021-11-20,34
-Telangana,2021-11-21,2
 Uttar Pradesh,2020-11-01,1
 Uttar Pradesh,2020-11-04,1
 Uttar Pradesh,2020-11-25,8
