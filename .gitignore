@@ -1,7 +1,19 @@
+# Python / environment
 venv/
-data/raw/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# model files
 *.pkl
 *.pt
-.env
-__pycache__/
+*.bin
+
+# raw + big data stays off GitHub (kept locally / on Drive)
+data/raw/*
+!data/raw/gdelt_india_protests.csv
 data/processed/posts_full.csv
+data/processed/*.tmp
