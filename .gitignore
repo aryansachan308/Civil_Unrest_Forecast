@@ -9,6 +9,7 @@ __pycache__/
 
 # model files
 *.pkl
+!models/scaler.pkl
 *.pt
 *.bin
 
