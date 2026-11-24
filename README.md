@@ -15,7 +15,7 @@ triggers and arguments, and how well do the extracted event sequences predict em
 | Gold annotation template (100 posts) | Member 1 | Template ready, **annotation pending** | `data/gold/gold_100_template.csv` |
 | Event extraction (triggers, actors, location, scale) | Member 2 | Done | `src/extract.py`, `src/lexicon.py` |
 | Aggregation + forecasting (XGBoost / LSTM) | Member 3 | Done | `src/aggregate.py`, `src/forecast.py` |
-| Evaluation + Streamlit demo | Member 4 | To do | planned: `src/evaluate.py`, `app.py` |
+| Evaluation + Streamlit demo | Member 4 | **Done** | `src/evaluate.py`, `app.py` |
 | Report | Member 1 | In progress | `docs/` |
 
 Please **do not recreate** anything marked Done. Pull it and build on it.
@@ -26,17 +26,33 @@ Please **do not recreate** anything marked Done. Pull it and build on it.
 ├── data/
 │   ├── raw/                  # gdelt_india_protests.csv only (other raw files are not on GitHub)
 │   ├── processed/
-│   │   ├── posts.csv         # 20,000 cleaned tweets for the extractor
-│   │   ├── post_counts.csv   # daily tweet counts per state (from ALL 180k tweets that have a state)
-│   │   └── labels.csv        # forecasting labels, 14 states x ~373 days
+│   │   ├── posts.csv                  # 20,000 cleaned tweets for the extractor
+│   │   ├── post_counts.csv            # daily tweet counts per state (from ALL 180k tweets that have a state)
+│   │   ├── labels.csv                 # forecasting labels, 14 states x ~373 days
+│   │   ├── extracted_events.csv       # Member 2 output: structured events from 20k tweets
+│   │   ├── features.csv               # Member 3 output: state x day feature matrix
+│   │   ├── metrics.json               # Member 3 output: XGBoost + LSTM test-set metrics
+│   │   ├── test_predictions.csv       # Member 3 output: best-model predictions on test set
+│   │   └── evaluation_results.json    # Member 4 output: extraction evaluation vs. gold
 │   └── gold/
-│       └── gold_100_template.csv   # 100 posts to hand-annotate (extraction evaluation)
+│       ├── gold_100_template.csv      # 100 posts to hand-annotate (extraction evaluation)
+│       └── gold_100.csv               # completed annotations — save here when done
+├── models/
+│   ├── xgboost_model.json             # trained XGBoost classifier
+│   ├── lstm_weights.npz               # trained LSTM weights (NumPy)
+│   └── scaler.pkl                     # StandardScaler fitted on train set
 ├── src/
 │   ├── preprocess.py         # raw tweets+users -> posts_full / posts / post_counts
 │   ├── labels.py             # GDELT -> labels.csv (also merges Telangana into Andhra Pradesh)
 │   ├── make_gold_template.py # picks the 100 posts to annotate
-│   └── clean_posts.py        # removes cut-off link fragments, &amp;, stray @
+│   ├── clean_posts.py        # removes cut-off link fragments, &amp;, stray @
+│   ├── lexicon.py            # event-type taxonomy, trigger regexes, escalation rules
+│   ├── extract.py            # event extraction pipeline (Member 2)
+│   ├── aggregate.py          # feature aggregation pipeline (Member 3)
+│   ├── forecast.py           # XGBoost + LSTM training and evaluation (Member 3)
+│   └── evaluate.py           # extraction evaluation vs. gold annotations (Member 4)
 ├── notebooks/                # exploration (explore2.py)
+├── app.py                    # Streamlit demo (Member 4)
 ├── requirements.txt
 └── README.md
 ```
@@ -50,6 +66,36 @@ venv\Scripts\activate        # Windows   (Mac/Linux: source venv/bin/activate)
 pip install -r requirements.txt
 ```
 Heavy models (`facebook/bart-large-mnli`, `dslim/bert-base-NER`) are easiest on Google Colab or Kaggle (free GPU).
+
+## Running the Streamlit demo
+
+All pre-computed outputs (metrics, predictions, evaluation results) are already committed, so the
+demo runs **immediately without re-training anything**.
+
+```
+# Make sure your virtual environment is activated first
+streamlit run app.py
+```
+
+The app opens in your browser at `http://localhost:8501` and has three tabs:
+
+| Tab | What it shows |
+|---|---|
+| **Live Extraction** | Paste any tweet — the extractor returns event type, actor, location, target, scale, and escalation in real time |
+| **Forecast Explorer** | Browse per-state surge predictions over the test period with an interactive time-series chart |
+| **Model Dashboard** | XGBoost vs. LSTM metrics (F1, ROC-AUC, confusion matrices) + extraction evaluation scores |
+
+## Running the evaluation script
+
+Compares Member 2's extractor output against the gold annotations and prints a full field-by-field report:
+
+```
+python -m src.evaluate
+```
+
+- Uses `data/gold/gold_100.csv` if it exists (fully annotated).
+- Falls back to `data/gold/gold_100_template.csv` (partially annotated — only annotated rows are scored).
+- Saves results to `data/processed/evaluation_results.json`.
 
 ## Data files (data contracts)
 
