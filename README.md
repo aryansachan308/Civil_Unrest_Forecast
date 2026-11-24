@@ -13,8 +13,8 @@ triggers and arguments, and how well do the extracted event sequences predict em
 | Data download, cleaning, 20k sample | Member 1 | Done | `src/preprocess.py`, `src/clean_posts.py` |
 | Ground-truth labels (GDELT surge label) | Member 1 | Done | `src/labels.py`, `data/processed/labels.csv` |
 | Gold annotation template (100 posts) | Member 1 | Template ready, **annotation pending** | `data/gold/gold_100_template.csv` |
-| Event extraction (triggers, actors, location, scale) | Member 2 | To do | planned: `src/extract.py`, `src/lexicon.py` |
-| Aggregation + forecasting (XGBoost / LSTM) | Member 3 | To do | planned: `src/aggregate.py`, `src/forecast.py` |
+| Event extraction (triggers, actors, location, scale) | Member 2 | Done | `src/extract.py`, `src/lexicon.py` |
+| Aggregation + forecasting (XGBoost / LSTM) | Member 3 | Done | `src/aggregate.py`, `src/forecast.py` |
 | Evaluation + Streamlit demo | Member 4 | To do | planned: `src/evaluate.py`, `app.py` |
 | Report | Member 1 | In progress | `docs/` |
 
