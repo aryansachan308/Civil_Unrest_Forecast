@@ -7,37 +7,37 @@
   "best_model": "LSTM (NumPy)",
   "xgboost": {
     "model": "XGBoost",
-    "threshold": 0.52,
-    "precision": 0.2492,
-    "recall": 0.2098,
-    "f1": 0.2278,
-    "roc_auc": 0.4924,
+    "threshold": 0.48,
+    "precision": 0.259,
+    "recall": 0.5504,
+    "f1": 0.3522,
+    "roc_auc": 0.5676,
     "confusion_matrix": [
       [
-        983,
-        232
+        637,
+        578
       ],
       [
-        290,
-        77
+        165,
+        202
       ]
     ]
   },
   "lstm": {
     "model": "LSTM (NumPy)",
     "threshold": 0.5,
-    "precision": 0.2456,
-    "recall": 0.3255,
-    "f1": 0.2799,
-    "roc_auc": 0.5109,
+    "precision": 0.2699,
+    "recall": 0.7947,
+    "f1": 0.403,
+    "roc_auc": 0.6037,
     "confusion_matrix": [
       [
-        802,
-        341
+        410,
+        733
       ],
       [
-        230,
-        111
+        70,
+        271
       ]
     ]
   }

@@ -14,8 +14,9 @@ triggers and arguments, and how well do the extracted event sequences predict em
 | Ground-truth labels (GDELT surge label) | Member 1 | Done | `src/labels.py`, `data/processed/labels.csv` |
 | Gold annotation template (100 posts) | Member 1 | Template ready, **annotation pending** | `data/gold/gold_100_template.csv` |
 | Event extraction (triggers, actors, location, scale) | Member 2 | Done | `src/extract.py`, `src/lexicon.py` |
+| Full-corpus extraction (163,569 geolocated posts) | Member 2 | Done | `src/extract_full.py`, `data/processed/extracted_events_full.csv` |
 | Aggregation + forecasting (XGBoost / LSTM) | Member 3 | Done | `src/aggregate.py`, `src/forecast.py` |
-| Evaluation + Streamlit demo | Member 4 | To do | planned: `src/evaluate.py`, `app.py` |
+| Evaluation + Streamlit demo | Member 4 | Done | `src/evaluate.py`, `app.py` |
 | Report | Member 1 | In progress | `docs/` |
 
 Please **do not recreate** anything marked Done. Pull it and build on it.
@@ -35,6 +36,10 @@ Please **do not recreate** anything marked Done. Pull it and build on it.
 │   ├── preprocess.py         # raw tweets+users -> posts_full / posts / post_counts
 │   ├── labels.py             # GDELT -> labels.csv (also merges Telangana into Andhra Pradesh)
 │   ├── make_gold_template.py # picks the 100 posts to annotate
+│   ├── extract.py            # lexicon extractor (runs on posts.csv, 20k sample)
+│   ├── extract_full.py       # same extractor over the whole corpus (163.6k posts)
+│   ├── aggregate.py          # events + volume + keywords -> features.csv (95 cols)
+│   ├── forecast.py           # XGBoost + NumPy LSTM -> metrics.json
 │   └── clean_posts.py        # removes cut-off link fragments, &amp;, stray @
 ├── notebooks/                # exploration (explore2.py)
 ├── requirements.txt
@@ -78,6 +83,22 @@ Member 3 can use it for keyword-based daily features over the whole data.
 ## Reproducing the data (only if you need to)
 Raw Kaggle files are not in the repo. Order: `preprocess.py` -> `labels.py` -> `make_gold_template.py` -> `clean_posts.py`.
 Do not re-run these just to use the project, the processed files are already committed.
+
+## Rebuilding the model features and metrics
+```
+python -m src.extract_full    # lexicon extractor over all 163,569 geolocated posts
+export PYTHONIOENCODING=utf-8 # Windows: avoids a cp1252 crash on the ✓/→ prints
+python -m src.aggregate       # -> data/processed/features.csv (95 columns)
+python -m src.forecast        # -> models/, metrics.json, test_predictions.csv
+```
+If `extracted_events_full.csv` is missing, `aggregate.py` falls back to the
+20k sample and prints a warning; the feature set shrinks accordingly.
+
+`features.csv` now carries event **rates** per 1000 lagged posts and per-1000
+keyword rates alongside the raw counts, so a quiet day with a few trigger
+tweets is not swamped by a loud day with hundreds. `forecast.py` derives its
+feature list from `features.csv` itself, so adding a feature to `aggregate.py`
+can no longer desynchronise the model from the data.
 
 Sources:
 - Tweets: Kaggle, *Farmers Protest Tweets Dataset (CSV)* (prathamsharma123), tweets + users files, Nov 2020 to Nov 2021.

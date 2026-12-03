@@ -80,80 +80,31 @@ LSTM_EPOCHS  = 40
 LSTM_LR      = 5e-3
 LSTM_BATCH   = 64
 
-XGB_N_ITER  = 30   # RandomizedSearch iterations
+XGB_N_ITER  = 60   # RandomizedSearch iterations
 XGB_CV_FOLDS = 5   # TimeSeriesSplit folds
 
 RANDOM_SEED = 42
 
 # ---------------------------------------------------------------------------
-# Feature columns (must exactly match features.csv columns, excluding
-# region, date, protest_next_3d)
+# Feature columns
 # ---------------------------------------------------------------------------
-FEATURE_COLS: List[str] = [
-    # Tweet volume
-    "n_posts",
-    "n_posts_3d_roll",
-    "n_posts_7d_roll",
-    "n_posts_14d_roll",
-    # Event-type counts
-    "n_protest",
-    "n_blockade",
-    "n_boycott",
-    "n_strike_bandh",
-    "n_march_rally",
-    "n_clash_violence",
-    "n_state_action",
-    # Escalation
-    "mean_escalation",
-    "max_escalation",
-    "n_esc2",
-    # Event-type rolling means (lagged – no look-ahead)
-    "n_protest_3d_roll",
-    "n_protest_7d_roll",
-    "n_blockade_3d_roll",
-    "n_blockade_7d_roll",
-    "n_boycott_3d_roll",
-    "n_boycott_7d_roll",
-    "n_strike_bandh_3d_roll",
-    "n_strike_bandh_7d_roll",
-    "n_march_rally_3d_roll",
-    "n_march_rally_7d_roll",
-    "n_clash_violence_3d_roll",
-    "n_clash_violence_7d_roll",
-    "n_state_action_3d_roll",
-    "n_state_action_7d_roll",
-    "mean_escalation_3d_roll",
-    "mean_escalation_7d_roll",
-    # Keyword signals from full corpus
-    "n_lathicharge_kw",
-    "n_bandh_kw",
-    "n_tractor_kw",
-    # Autoregressive surge lag features (safe: lag >= 4 days, no leakage)
-    "surge_lag4",
-    "surge_lag7",
-    "surge_lag14",
-    # Temporal features (day of week captures weekend/weekday protest cycle)
-    "day_of_week",
-    # National tweet volume (cross-region mobilisation signal)
-    "national_n_posts",
-    "national_n_posts_7d_roll",
-    # Activity trend (is posting accelerating or decelerating?)
-    "activity_trend",
-    # Region identity dummies (reference = Andhra Pradesh & Telangana)
-    "rgn_Bihar",
-    "rgn_Delhi",
-    "rgn_Gujarat",
-    "rgn_Haryana",
-    "rgn_Jammu and Kashmir",
-    "rgn_Karnataka",
-    "rgn_Kerala",
-    "rgn_Maharashtra",
-    "rgn_Punjab",
-    "rgn_Rajasthan",
-    "rgn_Tamil Nadu",
-    "rgn_Uttar Pradesh",
-    "rgn_West Bengal",
-]
+# Everything in features.csv except the keys and the label. The list is derived
+# from the file itself so that adding a feature in src/aggregate.py cannot
+# silently desynchronise the model from the data (the old hard-coded list did
+# exactly that: it dropped n_posts_28d_roll, every rate feature and the
+# calendar flags the aggregator already produced).
+NON_FEATURE_COLS = {"region", "date", "protest_next_3d"}
+
+FEATURE_COLS: List[str] = []
+
+
+def resolve_feature_cols(df: pd.DataFrame) -> List[str]:
+    """Populates FEATURE_COLS from the columns actually present in features.csv."""
+    global FEATURE_COLS
+    FEATURE_COLS = [c for c in df.columns if c not in NON_FEATURE_COLS]
+    if not FEATURE_COLS:
+        raise ValueError("features.csv has no usable feature columns")
+    return FEATURE_COLS
 
 
 # ===========================================================================
@@ -178,6 +129,9 @@ def load_and_split(
     df = pd.read_csv(features_path)
     df["date"] = pd.to_datetime(df["date"])
     df = df.sort_values(["region", "date"]).reset_index(drop=True)
+
+    resolve_feature_cols(df)
+    print(f"  Features    : {len(FEATURE_COLS)}")
 
     model_train = df[df["date"] <= val_cutoff].copy()
     val         = df[(df["date"] > val_cutoff) & (df["date"] <= train_cutoff)].copy()
@@ -244,20 +198,21 @@ def train_xgboost_tuned(
     base = xgb.XGBClassifier(
         scale_pos_weight=scale_pos_weight,
         eval_metric="logloss",
+        tree_method="hist",
         random_state=RANDOM_SEED,
         n_jobs=-1,
     )
 
     param_dist = {
-        "n_estimators":     [100, 200, 300, 500],
-        "max_depth":        [3, 4, 5, 6],
-        "learning_rate":    [0.01, 0.03, 0.05, 0.1],
+        "n_estimators":     [200, 300, 400, 600, 800],
+        "max_depth":        [2, 3, 4, 5],
+        "learning_rate":    [0.01, 0.02, 0.03, 0.05],
         "subsample":        [0.6, 0.7, 0.8, 0.9],
-        "colsample_bytree": [0.6, 0.7, 0.8, 0.9],
-        "min_child_weight": [1, 3, 5, 10],
+        "colsample_bytree": [0.4, 0.5, 0.6, 0.8],
+        "min_child_weight": [1, 3, 5, 10, 20],
         "gamma":            [0.0, 0.1, 0.5, 1.0],
         "reg_alpha":        [0.0, 0.1, 0.5, 1.0],
-        "reg_lambda":       [0.5, 1.0, 1.5, 2.0],
+        "reg_lambda":       [1.0, 2.0, 5.0, 10.0],
     }
 
     search = RandomizedSearchCV(
